@@ -1,7 +1,6 @@
 import csv
 from pathlib import Path
 from datetime import date
-
 DATA = Path(__file__).with_name("expenses.csv")
 FIELDS = ["date", "amount", "category", "description"]
 
